@@ -2,7 +2,7 @@ Basically, BruteShark network map JSON file contains the connections definitions
 
 In order to produce a network map that contains endpoints and connections, we need to perform a number of simple queries:
 
-CALL apoc.load.json("<YOUR-FILE>")  
+CALL apoc.load.json("YOUR-FILE-PATH")  
 YIELD value  
 MERGE (n:Host {host: value.Source})  
 WITH n, value  
