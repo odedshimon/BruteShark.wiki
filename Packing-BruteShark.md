@@ -1,5 +1,6 @@
 ### Pack BruteSharkCli:  
-dotnet publish -c Release -r ubuntu.16.04-x64 /p:PublishSingleFile=true
+1. Linux:   dotnet publish -c Release -r ubuntu.16.04-x64 /p:PublishSingleFile=true
+2. Windows: dotnet publish -c Release -r win-x64 /p:PublishSingleFile=true
 
 ### Pack BruteSharkDesktop:  
 1. Manual - 
